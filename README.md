@@ -1,2 +1,1 @@
-# This is a pyhton password validator
-<br>
+# Password-Validator with python
